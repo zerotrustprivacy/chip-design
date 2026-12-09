@@ -11,10 +11,11 @@ Every time I push code, GitHub automatically compiles and runs every C++ program
 | `01-hello-world` | First program | ✅ |
 | `02-number-systems` | Converting decimal to binary | ✅ |
 |  | Data types and expressions | ⬜ |
-|  | Branching (if / else) | ⬜ |
+|  | Branching (if / else) | ✅ |
 |  | Loops | ⬜ |
 |  | Functions | ⬜ |
 |  | Arrays and strings | ⬜ |
+| `08-vectors` | Vectors | ✅ |
 
 ## Part 2: Chip design (Verilog)
 
